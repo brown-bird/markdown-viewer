@@ -39,6 +39,22 @@ Then use it from anywhere:
 mdview README.md
 ```
 
+## Testing
+
+Install pytest (one time):
+
+```bash
+pip3 install pytest
+```
+
+Run the test suite:
+
+```bash
+python3 -m pytest tests/ -v
+```
+
+Tests cover HTML generation (template injection, XSS escaping, unicode), server routing (relative links, error codes, path traversal blocking), and CLI validation.
+
 ## Files
 
 | File | Purpose |
